@@ -1,0 +1,33 @@
+# Secrets
+.env
+
+# Base de données (données personnelles)
+*.db
+*.db-shm
+*.db-wal
+data/
+
+# WhatsApp session
+.wwebjs_auth/
+.wwebjs_cache/
+
+# Dépendances
+node_modules/
+
+# Brouillons générés
+drafts/
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude
+.claude/
+
+# Fichiers temporaires
+*.tmp
+*.bak

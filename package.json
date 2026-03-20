@@ -1,0 +1,25 @@
+{
+  "name": "jobwatch-bot",
+  "version": "1.0.0",
+  "description": "Assistant IA de veille emploi WhatsApp",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "setup": "node setup.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "axios": "^1.13.6",
+    "better-sqlite3": "^9.4.3",
+    "cheerio": "^1.2.0",
+    "dotenv": "^16.4.5",
+    "imap": "^0.8.19",
+    "mailparser": "^3.9.4",
+    "node-telegram-bot-api": "^0.66.0",
+    "pdf-parse": "^1.1.1",
+    "qrcode-terminal": "^0.12.0",
+    "rss-parser": "^3.13.0",
+    "whatsapp-web.js": "^1.23.0"
+  }
+}

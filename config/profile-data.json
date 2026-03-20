@@ -1,0 +1,56 @@
+{
+  "nom": "Marie Paule BEDJE",
+  "email": "mpbedje@gmail.com",
+  "resume": "Professionnelle ivoirienne de 43 ans avec plus de 15 ans d'expérience en logistique, administration, gestion commerciale et transit douanier. Fondatrice de MATIFAB, elle a exercé en Côte d'Ivoire et au Ghana en tant que multi-entrepreneur freelance, apportant un appui opérationnel aux PME. Récemment certifiée 5S/KAIZEN et en Supply Chain Management, elle cherche à intégrer une organisation pour optimiser les opérations et les moyens généraux.",
+  "competences_techniques": [
+    "Méthodologie 5S / KAIZEN",
+    "Gestion logistique (achats, stocks, moyens généraux)",
+    "Déclaration en douane",
+    "Opérations portuaires et aéroportuaires",
+    "Gestion administrative et commerciale",
+    "Intermédiation immobilière et commerciale",
+    "Supply Chain Management",
+    "Commerce électronique et vente en ligne",
+    "Maîtrise bureautique (Word, Excel)",
+    "Gestion documentaire et procédures internes",
+    "Coordination de prestataires",
+    "Gestion de stocks et inventaires"
+  ],
+  "competences_douces": [
+    "Organisation et structuration des processus",
+    "Gestion de la relation client",
+    "Autonomie et esprit entrepreneurial",
+    "Coordination et suivi opérationnel",
+    "Adaptabilité (expérience multi-pays)",
+    "Sens de l'initiative",
+    "Rigueur administrative"
+  ],
+  "annees_experience": 16,
+  "niveau": "Confirmé",
+  "langues": [
+    "Français (bilingue)",
+    "Anglais (bon niveau)"
+  ],
+  "contrats_recherches": [
+    "CDI",
+    "CDD",
+    "Freelance",
+    "Consulting"
+  ],
+  "lieux_acceptes": [
+    "Abidjan",
+    "Côte d'Ivoire",
+    "International",
+    "Remote"
+  ],
+  "secteurs_preferes": [
+    "Logistique & Supply Chain",
+    "Commerce & Distribution",
+    "Immobilier",
+    "PME & Conseil",
+    "Services numériques"
+  ],
+  "salaire_min": 0,
+  "salaire_max": 0,
+  "devise": "XOF"
+}
